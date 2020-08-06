@@ -8,8 +8,6 @@ location /node/ {
 }
 ```
 
-
-## Sponsorships
 ### Connecting Metamask
 - [ ] Metamask login/connect should pop up when page is loaded
 - [ ] The value of `Inactive Balance` and `Active Balance` should be changed from `_` (underline) to `0` or bigger numbers (when you have active/inactive subscriptions) after Metamask account is connected to the dashboard
