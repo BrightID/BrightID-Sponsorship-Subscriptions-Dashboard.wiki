@@ -12,6 +12,6 @@ systemctl restart sp-gunicorn
 ```
 # How to revert a deployment
 ```
-git reset --hard 56b85359e143cac47ab381e04e94a766976bb924
+git reset --hard $COMMIT_ID
 systemctl restart sp-gunicorn
 ```
