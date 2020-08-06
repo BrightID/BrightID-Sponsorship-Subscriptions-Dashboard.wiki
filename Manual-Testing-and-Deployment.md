@@ -17,7 +17,14 @@ location /node/ {
 - [ ] Editing the `Subs` value should result in updating the `DAI` value based on the subs price in the dashboard main page
 - [ ] `INSUFFICIENT DAI BALANCE` should be shown if you don't have enough dai shown in `DAI` field
 - [ ] `Purchage` button should be disabled and enabled after selecting the `I have read and agree to the privacy policy and terms of use` checkbox
-- [ ] Having dai, users should be able to purchage sponsorships and see their `Inactive Balance` increased in the dashboard main page 
+- [ ] Having dai, users should be able to purchage subscriptions and see their `Inactive Balance` increased in the dashboard main page 
+### Activate Subscriptions
+- [ ] Inactive subs balance should automatically be loaded into `Subs` field
+- [ ] `Activate` button should be disabled and enabled after selecting the `I have read and agree to the privacy policy and terms of use` checkbox
+- [ ] Having inactive subs, users should be able to activate them (or part of them) and see their `Inactive Balance` decreased and `Active Balance` increased in the dashboard main page
+### Claim Sponsorships from Subscriptions
+- [ ] `Claim` button should be disabled and enabled after selecting the `I have read and agree to the privacy policy and terms of use` checkbox
+- [ ] Having active subs, users should be able to claim sponsorships and see their sponsorships balance increased in the dashboard main page
 ### Assign Sponsorships
 - [ ] All expected apps should appear in the list
 - [ ] Selecting one of the apps and clicking the `Balance` should display `Total Assigned` and `You Assigned` values correctly
