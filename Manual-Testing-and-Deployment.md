@@ -10,8 +10,20 @@ location /node/ {
 
 
 ## Sponsorships
-### Apps
-- [ ] All expected apps should appear in the list 
+### Connecting Metamask
+- [ ] Metamask login/connect should pop up when page is loaded
+- [ ] The value of `Inactive Balance` and `Active Balance` should be changed from `_` (underline) to `0` or bigger numbers (when you have active/inactive subscriptions) after Metamask account is connected to the dashboard
+### Purchase Subscriptions
+- [ ] Editing the `Subs` value should result in updating the `DAI` value based on the subs price in the dashboard main page
+- [ ] `INSUFFICIENT DAI BALANCE` should be shown if you don't have enough dai shown in `DAI` field
+- [ ] `Purchage` button should be disabled and enabled after selecting the `I have read and agree to the privacy policy and terms of use` checkbox
+- [ ] Having dai, users should be able to purchage sponsorships and see their `Inactive Balance` increased in the dashboard main page 
+### Assign Sponsorships
+- [ ] All expected apps should appear in the list
+- [ ] Selecting one of the apps and clicking the `Balance` should display `Total Assigned` and `You Assigned` values correctly
+- [ ] Having sponsorships, users should be able to assign sponsorships to one of the apps and see the `Total Assigned` and `You Assigned` balance increased after transaction mined, by clicking on `Balance`
+### Check App Balance
+- [ ] All expected apps should appear in the list
 - [ ] Balance should be correct for one of the apps
 
 # How to deploy
